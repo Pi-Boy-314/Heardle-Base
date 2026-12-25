@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "resolveJsonModule": true,
+    "lib": ["DOM", "ES2015", "ES2017"]
+  },
+  "exclude": ["node_modules", "dist"]
+}

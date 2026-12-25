@@ -1,0 +1,125 @@
+/* Shared pieces: header, buttons, sections, rows of games, result pages and dialogs. */
+@import './base.css';
+@import './games.css';
+
+.top{flex:none;height:var(--head);border-bottom:1px solid var(--border)}
+.top .in{display:flex;align-items:center;justify-content:space-between;gap:8px;height:calc(var(--head) - 1px);max-width:992px;margin:0 auto;padding:0 16px}
+.home{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;height:48px;text-align:left;white-space:nowrap}
+.title{font-size:var(--title-size);font-weight:800;line-height:1.25}
+.title i{font-style:normal}
+.number{font-size:14px;color:var(--quiet);line-height:1.3}
+nav{display:flex}
+nav button{min-width:40px;height:44px;padding:0 7px;font-size:15px;font-weight:600}
+nav button:last-child{padding-right:0;text-align:right}
+
+main{width:100%;max-width:592px;margin:0 auto;padding:0 16px}
+
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 10px;border:1px solid var(--border);border-radius:3px;font-size:17px;font-weight:700;white-space:nowrap;text-decoration:none;flex:none}
+.btn.go{background:var(--main);border-color:var(--main);color:var(--on-main)}
+.btn:disabled{opacity:.5}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+textarea{width:100%;padding:10px;background:var(--page);border:1px solid var(--field);border-radius:3px;font-size:16px;line-height:1.4;resize:none}
+
+/* A part of a page: a line above it, no box */
+.part{border-top:1px solid var(--border);padding-top:20px}
+
+/* Result pages, games list and other pages that scroll */
+main.result,main.games-screen{padding-top:24px;padding-bottom:32px}
+.result,.games-screen{display:flex;flex-direction:column;gap:20px}
+.games-screen>h1{margin-bottom:-4px}
+.answer-card{display:flex;flex-direction:column;gap:20px}
+.song-card{display:flex;align-items:center;gap:16px;position:relative}
+.song-card>img{width:120px;height:120px;flex:none;object-fit:cover}
+.song-card>div{min-width:0}
+.song-card h2{overflow-wrap:anywhere}
+.song-card p{margin-top:4px;color:var(--quiet);font-size:15px}
+.song-card a{display:inline-flex;align-items:center;min-height:40px;font-size:15px;font-weight:600}
+/* A cover on its own, above what it belongs to */
+.big-cover{display:block;width:min(220px,62vw);height:auto;aspect-ratio:1;object-fit:cover;margin:0 auto}
+.squares{display:flex;flex-wrap:wrap;gap:6px}
+.squares li{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--border);border-radius:3px}
+.squares .skip,.squares .wrong{background:var(--filled)}
+.squares .wrong .icon{color:var(--wrong-light)}
+.squares .right{background:var(--right);border-color:var(--right);color:var(--on-main)}
+.problem{color:var(--wrong-light);font-size:15px}
+.birthday{font-size:16px;line-height:1.5}
+.next{display:flex;align-items:baseline;justify-content:space-between;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:12px 0;font-weight:600}
+.next b{font-size:32px;font-weight:700;line-height:1.2}
+.next+.part{border-top:0;padding-top:0}
+.result section{display:flex;flex-direction:column;gap:12px}
+.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}
+.numbers b{display:block;font-size:28px;font-weight:700;line-height:1.2}
+.numbers span{display:block;font-size:14px;line-height:1.25}
+.bars{display:flex;flex-direction:column;gap:4px}
+.bars li{display:grid;grid-template-columns:52px 1fr;gap:8px;align-items:center;font-size:14px}
+.bars .bar{min-width:32px;height:22px;padding:0 7px;background:var(--border);text-align:right;font-weight:700;line-height:22px}
+.bars .bar.today{background:var(--right);color:var(--on-main)}
+.club{margin-top:12px;font-weight:700}
+.next-up,.more{display:flex;flex-direction:column;gap:12px}
+
+/* Rows of games: lines, not boxes */
+.games li+li{border-top:1px solid var(--border)}
+.games .game{display:grid;grid-template-columns:44px 1fr auto;column-gap:12px;align-content:center;width:100%;min-height:72px;padding:10px 0;text-align:left}
+.next-up .games .game{padding:10px 12px;border:2px solid var(--main);border-radius:3px}
+.tile-icon{grid-column:1;grid-row:1/4;align-self:center;display:grid;place-items:center;width:44px;height:44px;border-radius:3px;background:var(--filled)}
+.tile-icon svg{width:24px;height:24px}
+.live .tile-icon{background:var(--main);color:var(--on-main)}
+.name{grid-column:2;font-size:18px;font-weight:700;line-height:1.3}
+.pitch{grid-column:2;font-size:15px;line-height:1.35;color:var(--quiet)}
+.status{grid-column:3;grid-row:1/3;align-self:center;font-size:14px;color:var(--quiet);text-align:right;white-space:nowrap}
+.game:focus-visible{outline-offset:-2px}
+/* Narrow phones: the score goes under the words, so they keep their width */
+@media (max-width:420px){
+  .games .game .status{grid-column:2/-1;grid-row:auto;text-align:left;margin-top:2px}
+  .games .game :is(.name,.pitch){grid-column:2/-1}
+}
+.below{display:flex;flex-direction:column;gap:8px}
+.rating{text-align:center}
+.rating>*+*{margin-top:10px}
+.rating .felt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.rating form{display:grid;gap:10px}
+.rating .btn{width:100%;height:40px;padding:0 4px;font-size:15px;font-weight:600}
+.rating .btn.chosen{background:var(--text);border-color:var(--text);color:var(--page)}
+.rating small{font-size:14px;line-height:1.35;color:var(--quiet)}
+dialog .rating{text-align:left}
+
+/* Dialogs */
+dialog{margin:auto;width:calc(100% - 32px);max-width:440px;max-height:calc(100dvh - 32px);overflow-y:auto;padding:24px;background:var(--page);color:var(--text);border:1px solid var(--border);border-radius:3px}
+dialog:focus{outline:0}
+dialog::backdrop{background:rgb(0 0 0/.7)}
+.close{float:right;display:grid;place-items:center;width:44px;height:44px;margin:-12px -12px 0 8px}
+.close .icon{width:24px;height:24px}
+dialog h2{margin-bottom:16px}
+dialog h3{margin:20px 0 10px}
+dialog .numbers+h3{margin-top:24px}
+.lead{font-size:17px;margin-bottom:10px}
+.rules{list-style:disc;padding-left:20px}
+.example{margin-bottom:12px;--row:42px}
+.example p{margin-top:4px;font-size:15px}
+.links{display:grid;gap:8px}
+.other{margin:12px 0 8px}
+
+/* Small phones */
+@media (max-width:384px){
+  .title{font-size:calc(var(--title-size) - 1px)}
+}
+@media (max-width:359px){
+  .top .in{gap:4px}
+  .title{font-size:16px}
+  .title i{display:none}
+  nav button{font-size:14px}
+  .btn{font-size:15px}
+}
+@media (max-height:600px){
+  :root{--head:50px}
+}
+@media (min-width:700px) and (min-height:501px){
+  .title{font-size:calc(var(--title-size) + 2px)}
+  main.games-screen{max-width:672px}
+}
+/* Sliders */
+input[type=range]{appearance:none;width:100%;height:40px;margin-top:4px;background:none;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:8px;background:var(--well)}
+input[type=range]::-moz-range-track{height:8px;background:var(--well)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:28px;height:28px;margin-top:-10px;border:0;border-radius:3px;background:var(--main)}
+input[type=range]::-moz-range-thumb{width:28px;height:28px;border:0;border-radius:3px;background:var(--main)}

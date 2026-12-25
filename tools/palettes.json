@@ -1,0 +1,7 @@
+[
+ {"name": "classic", "page": "#121212", "filled": "#2b2b2b", "line": "#4a4a4a", "text": "#ffffff", "quiet": "#b4b4b4", "accent": "#1d7e05", "accentInk": "#ffffff", "wrong": "#b3261e", "light": {"page": "#f7f7f7", "filled": "#e4e4e4", "line": "#b0b0b0", "text": "#121212", "quiet": "#585858"}},
+ {"name": "ocean", "page": "#0e151b", "filled": "#1f2b34", "line": "#3d505e", "text": "#ffffff", "quiet": "#b4b4b4", "accent": "#1668c4", "accentInk": "#ffffff", "wrong": "#b3261e", "light": {"page": "#f4f8fb", "filled": "#dde7ee", "line": "#a5b7c5", "text": "#0e151b", "quiet": "#4f5a63"}},
+ {"name": "ember", "page": "#171110", "filled": "#322624", "line": "#57433f", "text": "#ffffff", "quiet": "#b4b4b4", "accent": "#b84a0c", "accentInk": "#ffffff", "wrong": "#b3261e", "light": {"page": "#fbf6f4", "filled": "#eee1dc", "line": "#c0aba4", "text": "#171110", "quiet": "#5f534f"}},
+ {"name": "violet", "page": "#14111a", "filled": "#2a2536", "line": "#4b4360", "text": "#ffffff", "quiet": "#b4b4b4", "accent": "#6d46c9", "accentInk": "#ffffff", "wrong": "#b3261e", "light": {"page": "#f8f6fc", "filled": "#e6e1f1", "line": "#b1a7c6", "text": "#14111a", "quiet": "#57515f"}},
+ {"name": "rose", "page": "#171115", "filled": "#32242d", "line": "#57404f", "text": "#ffffff", "quiet": "#b4b4b4", "accent": "#b8306b", "accentInk": "#ffffff", "wrong": "#b3261e", "light": {"page": "#fcf6f9", "filled": "#f0e0e8", "line": "#c4aab7", "text": "#171115", "quiet": "#5f525a"}}
+]

@@ -1,0 +1,54 @@
+{
+ "heardle-name": "Demo Singer",
+ "site-url": "https://demo.example/",
+ "start-date": "2026-01-01T06:00:00.000Z",
+ "timezone": "America/Chicago",
+ "now-playing": null,
+ "links": [
+  {
+   "name": "Listen",
+   "detail": "Every song",
+   "url": "https://example.com/listen"
+  }
+ ],
+ "related-heardles": [],
+ "song-list-link": "",
+ "repo": "",
+ "maker": {
+  "name": "",
+  "url": ""
+ },
+ "support": "https://example.com/support",
+ "leave-out": [],
+ "guess-number": 6,
+ "times": [
+  1,
+  2,
+  4,
+  8,
+  16,
+  32
+ ],
+ "separator": [
+  8,
+  16,
+  28,
+  44,
+  64,
+  100
+ ],
+ "phrases": {
+  "song-list": "See the full list of {heardle-name} Heardle songs.",
+  "infinite-pub-text": "Play \n {heardle-name} Heardle Infinite!",
+  "skipped": "SKIPPED",
+  "skip-button": "Skip",
+  "submit-button": "Submit",
+  "next-button": "Next",
+  "share-button": "Share",
+  "infinite-win-text": "You got the {heardle-name} song within {unlocked-time} seconds.",
+  "default-win-text": "You got today's {heardle-name} Heardle within {unlocked-time} seconds.",
+  "infinite-lose-text": "You didn't get the {heardle-name} song. You can always try again!",
+  "default-lose-text": "You didn't get today's {heardle-name} Heardle. Better luck tomorrow!",
+  "timer-text": "The next {heardle-name} song starts in:"
+ }
+}

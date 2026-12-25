@@ -1,0 +1,82 @@
+[
+ {
+  "groups": [
+   {
+    "name": "On Paper Harbor",
+    "songs": [
+     "lantern-street",
+     "cold-tide",
+     "salt-and-ash",
+     "morning-ferry"
+    ]
+   },
+   {
+    "name": "On Quiet Machines",
+    "songs": [
+     "copper-wire",
+     "static",
+     "sleeping-engine",
+     "yellow-signal"
+    ]
+   },
+   {
+    "name": "On Orange Season",
+    "songs": [
+     "orchard",
+     "honey-weather",
+     "red-kite",
+     "barefoot-road"
+    ]
+   },
+   {
+    "name": "Remixes and versions",
+    "songs": [
+     "moth-night-remix",
+     "thaw-night-remix",
+     "dew-slow-remix",
+     "string-piano-version"
+    ]
+   }
+  ]
+ },
+ {
+  "groups": [
+   {
+    "name": "On Night Ferry",
+    "songs": [
+     "undertow",
+     "blue-window",
+     "compass",
+     "far-shore"
+    ]
+   },
+   {
+    "name": "A color in the title",
+    "songs": [
+     "gold-thread",
+     "white-lattice",
+     "black-feather",
+     "green-light"
+    ]
+   },
+   {
+    "name": "One word",
+    "songs": [
+     "greenhouse",
+     "snowline",
+     "updraft",
+     "shortwave"
+    ]
+   },
+   {
+    "name": "Two words",
+    "songs": [
+     "lantern-street",
+     "letters-home",
+     "open-field",
+     "signal-fire"
+    ]
+   }
+  ]
+ }
+]

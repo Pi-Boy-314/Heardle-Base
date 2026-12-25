@@ -1,0 +1,17 @@
+node_modules
+dist
+dist-playtest
+.vite
+*.log
+.DS_Store
+.vercel
+.env*
+.venv
+__pycache__
+
+# Sound: it goes to the site with `vercel --prod`, never to GitHub
+public/audio
+/songs-*
+
+# Players' feedback from testing at home
+/feedback

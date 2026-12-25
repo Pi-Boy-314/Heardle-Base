@@ -1,0 +1,20 @@
+# What `vercel --prod` leaves out. Without this file it would follow .gitignore and leave the clips behind,
+# and every song would be silent. So public/audio is deliberately not listed.
+.git
+node_modules
+.venv
+dist
+dist-playtest
+.vercel
+.claude
+.github
+.vscode
+docs
+tests
+tools
+/songs-*
+/song-list.*
+/feedback
+*.log
+.DS_Store
+.env*

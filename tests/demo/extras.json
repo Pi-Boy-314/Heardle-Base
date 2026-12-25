@@ -1,0 +1,176 @@
+{
+ "albums": [
+  {
+   "name": "Paper Harbor",
+   "songs": [
+    "lantern-street",
+    "cold-tide",
+    "salt-and-ash",
+    "morning-ferry",
+    "gold-thread",
+    "harbor-lights",
+    "rope-bridge",
+    "tin-roof",
+    "high-water",
+    "ballast",
+    "night-watch",
+    "anchor"
+   ]
+  },
+  {
+   "name": "Quiet Machines",
+   "songs": [
+    "copper-wire",
+    "static",
+    "sleeping-engine",
+    "yellow-signal",
+    "small-hours",
+    "switchboard"
+   ]
+  },
+  {
+   "name": "Orange Season",
+   "songs": [
+    "orchard",
+    "honey-weather",
+    "red-kite",
+    "barefoot-road",
+    "summer-ledger",
+    "windfall"
+   ]
+  },
+  {
+   "name": "Night Ferry",
+   "songs": [
+    "undertow",
+    "blue-window",
+    "compass",
+    "far-shore",
+    "moth",
+    "last-crossing"
+   ]
+  },
+  {
+   "name": "Glass Garden",
+   "songs": [
+    "greenhouse",
+    "slow-bloom",
+    "white-lattice",
+    "dew",
+    "iron-gate",
+    "perennial"
+   ]
+  },
+  {
+   "name": "Winter Post",
+   "songs": [
+    "letters-home",
+    "snowline",
+    "kettle",
+    "silver-spoon",
+    "postmark",
+    "thaw"
+   ]
+  },
+  {
+   "name": "Paper Kites",
+   "songs": [
+    "updraft",
+    "string",
+    "black-feather",
+    "open-field",
+    "tailwind",
+    "falling-slowly-upward"
+   ]
+  },
+  {
+   "name": "Low Tide Radio",
+   "songs": [
+    "dial-tone",
+    "shortwave",
+    "green-light",
+    "signal-fire",
+    "driftwood",
+    "sign-off"
+   ]
+  }
+ ],
+ "together": [
+  "gold-thread",
+  "windfall",
+  "static-night-remix",
+  "compass",
+  "snowline",
+  "tailwind",
+  "dial-tone",
+  "dew"
+ ],
+ "released": {
+  "lantern-street": "2017-01-05",
+  "cold-tide": "2017-03-06",
+  "salt-and-ash": "2017-09-01",
+  "morning-ferry": "2017-09-01",
+  "gold-thread": "2017-09-01",
+  "harbor-lights": "2017-09-01",
+  "rope-bridge": "2017-09-01",
+  "tin-roof": "2017-09-01",
+  "high-water": "2017-09-01",
+  "ballast": "2017-09-01",
+  "night-watch": "2017-09-01",
+  "anchor": "2017-09-01",
+  "copper-wire": "2018-01-05",
+  "static": "2018-03-06",
+  "sleeping-engine": "2018-09-01",
+  "yellow-signal": "2018-09-01",
+  "small-hours": "2018-09-01",
+  "switchboard": "2018-09-01",
+  "orchard": "2019-01-05",
+  "honey-weather": "2019-03-06",
+  "red-kite": "2019-09-01",
+  "barefoot-road": "2019-09-01",
+  "summer-ledger": "2019-09-01",
+  "windfall": "2019-09-01",
+  "undertow": "2020-01-05",
+  "blue-window": "2020-03-06",
+  "compass": "2020-09-01",
+  "far-shore": "2020-09-01",
+  "moth": "2020-09-01",
+  "last-crossing": "2020-09-01",
+  "greenhouse": "2021-01-05",
+  "slow-bloom": "2021-03-06",
+  "white-lattice": "2021-09-01",
+  "dew": "2021-09-01",
+  "iron-gate": "2021-09-01",
+  "perennial": "2021-09-01",
+  "letters-home": "2022-01-05",
+  "snowline": "2022-03-06",
+  "kettle": "2022-09-01",
+  "silver-spoon": "2022-09-01",
+  "postmark": "2022-09-01",
+  "thaw": "2022-09-01",
+  "updraft": "2023-01-05",
+  "string": "2023-03-06",
+  "black-feather": "2023-09-01",
+  "open-field": "2023-09-01",
+  "tailwind": "2023-09-01",
+  "falling-slowly-upward": "2023-09-01",
+  "dial-tone": "2024-01-05",
+  "shortwave": "2024-03-06",
+  "green-light": "2024-09-01",
+  "signal-fire": "2024-09-01",
+  "driftwood": "2024-09-01",
+  "sign-off": "2024-09-01",
+  "cold-tide-slow-remix": "2025-01-09",
+  "static-night-remix": "2025-02-09",
+  "red-kite-piano-version": "2025-03-09",
+  "compass-slow-remix": "2025-04-09",
+  "moth-night-remix": "2025-05-09",
+  "dew-slow-remix": "2025-06-09",
+  "kettle-night-remix": "2025-07-09",
+  "string-piano-version": "2025-08-09",
+  "driftwood-slow-remix": "2025-09-09",
+  "thaw-night-remix": "2025-10-09",
+  "salt-and-ash-live": "2025-01-03",
+  "far-shore-acoustic": "2025-02-03"
+ }
+}

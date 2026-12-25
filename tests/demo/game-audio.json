@@ -1,0 +1,286 @@
+{
+ "stems": [
+  {
+   "id": "lantern-street",
+   "files": [
+    "demo-stem0-00",
+    "demo-stem0-01",
+    "demo-stem0-02",
+    "demo-stem0-03"
+   ]
+  },
+  {
+   "id": "cold-tide",
+   "files": [
+    "demo-stem1-00",
+    "demo-stem1-01",
+    "demo-stem1-02",
+    "demo-stem1-03"
+   ]
+  },
+  {
+   "id": "salt-and-ash",
+   "files": [
+    "demo-stem2-00",
+    "demo-stem2-01",
+    "demo-stem2-02",
+    "demo-stem2-03"
+   ]
+  },
+  {
+   "id": "morning-ferry",
+   "files": [
+    "demo-stem3-00",
+    "demo-stem3-01",
+    "demo-stem3-02",
+    "demo-stem3-03"
+   ]
+  },
+  {
+   "id": "gold-thread",
+   "files": [
+    "demo-stem4-00",
+    "demo-stem4-01",
+    "demo-stem4-02",
+    "demo-stem4-03"
+   ]
+  },
+  {
+   "id": "harbor-lights",
+   "files": [
+    "demo-stem5-00",
+    "demo-stem5-01",
+    "demo-stem5-02",
+    "demo-stem5-03"
+   ]
+  }
+ ],
+ "drops": [
+  {
+   "id": "rope-bridge",
+   "clip": "demo-drop-00",
+   "at": 8,
+   "beat": 0.5,
+   "bpm": 120
+  },
+  {
+   "id": "tin-roof",
+   "clip": "demo-drop-01",
+   "at": 8,
+   "beat": 0.5,
+   "bpm": 120
+  },
+  {
+   "id": "high-water",
+   "clip": "demo-drop-02",
+   "at": 8,
+   "beat": 0.5,
+   "bpm": 120
+  },
+  {
+   "id": "ballast",
+   "clip": "demo-drop-03",
+   "at": 8,
+   "beat": 0.5,
+   "bpm": 120
+  },
+  {
+   "id": "night-watch",
+   "clip": "demo-drop-04",
+   "at": 8,
+   "beat": 0.5,
+   "bpm": 120
+  },
+  {
+   "id": "anchor",
+   "clip": "demo-drop-05",
+   "at": 8,
+   "beat": 0.5,
+   "bpm": 120
+  },
+  {
+   "id": "copper-wire",
+   "clip": "demo-drop-06",
+   "at": 8,
+   "beat": 0.5,
+   "bpm": 120
+  },
+  {
+   "id": "static",
+   "clip": "demo-drop-07",
+   "at": 8,
+   "beat": 0.5,
+   "bpm": 120
+  }
+ ],
+ "mashups": [
+  {
+   "ids": [
+    "lantern-street",
+    "undertow"
+   ],
+   "file": "demo-mash-00"
+  },
+  {
+   "ids": [
+    "cold-tide",
+    "blue-window"
+   ],
+   "file": "demo-mash-01"
+  },
+  {
+   "ids": [
+    "salt-and-ash",
+    "compass"
+   ],
+   "file": "demo-mash-02"
+  },
+  {
+   "ids": [
+    "morning-ferry",
+    "far-shore"
+   ],
+   "file": "demo-mash-03"
+  },
+  {
+   "ids": [
+    "gold-thread",
+    "moth"
+   ],
+   "file": "demo-mash-04"
+  },
+  {
+   "ids": [
+    "harbor-lights",
+    "last-crossing"
+   ],
+   "file": "demo-mash-05"
+  },
+  {
+   "ids": [
+    "rope-bridge",
+    "greenhouse"
+   ],
+   "file": "demo-mash-06"
+  },
+  {
+   "ids": [
+    "tin-roof",
+    "slow-bloom"
+   ],
+   "file": "demo-mash-07"
+  },
+  {
+   "ids": [
+    "high-water",
+    "white-lattice"
+   ],
+   "file": "demo-mash-08"
+  },
+  {
+   "ids": [
+    "ballast",
+    "dew"
+   ],
+   "file": "demo-mash-09"
+  },
+  {
+   "ids": [
+    "night-watch",
+    "iron-gate"
+   ],
+   "file": "demo-mash-10"
+  },
+  {
+   "ids": [
+    "anchor",
+    "perennial"
+   ],
+   "file": "demo-mash-11"
+  },
+  {
+   "ids": [
+    "copper-wire",
+    "letters-home"
+   ],
+   "file": "demo-mash-12"
+  },
+  {
+   "ids": [
+    "static",
+    "snowline"
+   ],
+   "file": "demo-mash-13"
+  },
+  {
+   "ids": [
+    "sleeping-engine",
+    "kettle"
+   ],
+   "file": "demo-mash-14"
+  },
+  {
+   "ids": [
+    "yellow-signal",
+    "silver-spoon"
+   ],
+   "file": "demo-mash-15"
+  },
+  {
+   "ids": [
+    "small-hours",
+    "postmark"
+   ],
+   "file": "demo-mash-16"
+  },
+  {
+   "ids": [
+    "switchboard",
+    "thaw"
+   ],
+   "file": "demo-mash-17"
+  },
+  {
+   "ids": [
+    "orchard",
+    "updraft"
+   ],
+   "file": "demo-mash-18"
+  },
+  {
+   "ids": [
+    "honey-weather",
+    "string"
+   ],
+   "file": "demo-mash-19"
+  },
+  {
+   "ids": [
+    "red-kite",
+    "black-feather"
+   ],
+   "file": "demo-mash-20"
+  },
+  {
+   "ids": [
+    "barefoot-road",
+    "open-field"
+   ],
+   "file": "demo-mash-21"
+  },
+  {
+   "ids": [
+    "summer-ledger",
+    "tailwind"
+   ],
+   "file": "demo-mash-22"
+  },
+  {
+   "ids": [
+    "windfall",
+    "falling-slowly-upward"
+   ],
+   "file": "demo-mash-23"
+  }
+ ]
+}
